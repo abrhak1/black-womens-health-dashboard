@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+  <rect width="1200" height="627" fill="#16242F"/>
+  <rect x="0" y="0" width="14" height="627" fill="#A8355C"/>
+  <text x="70" y="92" font-family="Anonymous Pro, DejaVu Sans Mono, monospace" font-size="22" letter-spacing="3" fill="#9FB0B8">2024 NHIS ADULT SURVEY  ·  DATA DASHBOARD</text>
+  <text x="70" y="210" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="70" fill="#EDEFE9" letter-spacing="-1">Health Disparities &amp;</text>
+  <text x="70" y="292" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="70" fill="#EDEFE9" letter-spacing="-1">Healthcare Access</text>
+  <text x="70" y="364" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="500" font-size="31" fill="#9FB0B8">Insurance coverage and cost barriers among</text>
+  <text x="70" y="406" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="600" font-size="31" fill="#E9C3D1">Black/African American women</text>
+  <g font-family="Anonymous Pro, DejaVu Sans Mono, monospace" font-size="21" fill="#EDEFE9">
+    <rect x="70" y="448" width="290" height="42" rx="21" fill="#A8355C"/>
+    <text x="94" y="476">Black/African American</text>
+    <rect x="374" y="448" width="112" height="42" rx="21" fill="#5C7FA0"/>
+    <text x="398" y="476">White</text>
+    <rect x="500" y="448" width="112" height="42" rx="21" fill="#C08F2E"/>
+    <text x="524" y="476">Asian</text>
+    <rect x="626" y="448" width="252" height="42" rx="21" fill="#5F8F68"/>
+    <text x="650" y="476">Other/multiple-race</text>
+  </g>
+  <line x1="70" y1="528" x2="1130" y2="528" stroke="#33475A" stroke-width="2"/>
+  <text x="70" y="580" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="600" font-size="28" fill="#EDEFE9">Abrha Kesetebrhan</text>
+  <text x="1130" y="580" text-anchor="end" font-family="Anonymous Pro, DejaVu Sans Mono, monospace" font-size="21" fill="#9FB0B8">CDC National Health Interview Survey</text>
+</svg>

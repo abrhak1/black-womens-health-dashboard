@@ -1,0 +1,149 @@
+{
+  "black": {
+    "n": 1992,
+    "insured": 94.32,
+    "uninsured": 5.68,
+    "insuredN": 1876,
+    "uninsuredN": 113,
+    "insValidN": 1989,
+    "delayed": 8.16,
+    "delayedYesN": 160,
+    "delayedNoN": 1801,
+    "delayedValidN": 1961,
+    "needed": 8.22,
+    "neededYesN": 161,
+    "neededNoN": 1797,
+    "neededValidN": 1958,
+    "health": {
+      "Excellent": 16.52,
+      "Very Good": 25.25,
+      "Good": 34.19,
+      "Fair": 19.13,
+      "Poor": 4.92
+    },
+    "healthN": {
+      "Excellent": 329,
+      "Very Good": 503,
+      "Good": 681,
+      "Fair": 381,
+      "Poor": 98
+    },
+    "fairPoor": 24.05
+  },
+  "white": {
+    "n": 13043,
+    "insured": 95.54,
+    "uninsured": 4.46,
+    "insuredN": 12457,
+    "uninsuredN": 581,
+    "insValidN": 13038,
+    "delayed": 8.73,
+    "delayedYesN": 1131,
+    "delayedNoN": 11827,
+    "delayedValidN": 12958,
+    "needed": 7.09,
+    "neededYesN": 919,
+    "neededNoN": 12042,
+    "neededValidN": 12961,
+    "health": {
+      "Excellent": 19.75,
+      "Very Good": 35.0,
+      "Good": 29.71,
+      "Fair": 12.23,
+      "Poor": 3.31
+    },
+    "healthN": {
+      "Excellent": 2575,
+      "Very Good": 4563,
+      "Good": 3874,
+      "Fair": 1594,
+      "Poor": 432
+    },
+    "fairPoor": 15.54
+  },
+  "asian": {
+    "n": 1043,
+    "insured": 96.74,
+    "uninsured": 3.26,
+    "insuredN": 1009,
+    "uninsuredN": 34,
+    "insValidN": 1043,
+    "delayed": 4.36,
+    "delayedYesN": 45,
+    "delayedNoN": 988,
+    "delayedValidN": 1033,
+    "needed": 3.68,
+    "neededYesN": 38,
+    "neededNoN": 995,
+    "neededValidN": 1033,
+    "health": {
+      "Excellent": 22.91,
+      "Very Good": 33.56,
+      "Good": 31.74,
+      "Fair": 8.72,
+      "Poor": 3.07
+    },
+    "healthN": {
+      "Excellent": 239,
+      "Very Good": 350,
+      "Good": 331,
+      "Fair": 91,
+      "Poor": 32
+    },
+    "fairPoor": 11.79
+  },
+  "other": {
+    "n": 649,
+    "insured": 91.96,
+    "uninsured": 8.04,
+    "insuredN": 595,
+    "uninsuredN": 52,
+    "insValidN": 647,
+    "delayed": 13.47,
+    "delayedYesN": 87,
+    "delayedNoN": 559,
+    "delayedValidN": 646,
+    "needed": 12.87,
+    "neededYesN": 83,
+    "neededNoN": 562,
+    "neededValidN": 645,
+    "health": {
+      "Excellent": 15.59,
+      "Very Good": 31.02,
+      "Good": 31.17,
+      "Fair": 15.12,
+      "Poor": 7.1
+    },
+    "healthN": {
+      "Excellent": 101,
+      "Very Good": 201,
+      "Good": 202,
+      "Fair": 98,
+      "Poor": 46
+    },
+    "fairPoor": 22.22
+  },
+  "black_profile": {
+    "age_mean": 52.72,
+    "age_median": 53.0,
+    "age_min": 18,
+    "age_max": 99,
+    "poverty_mean": 2.878,
+    "poverty_median": 2.095,
+    "age_bins": {
+      "18-24": 98,
+      "25-34": 302,
+      "35-44": 336,
+      "45-54": 311,
+      "55-64": 349,
+      "65-74": 320,
+      "75+": 276
+    },
+    "poverty_bins": {
+      "<1.0": 424,
+      "1.0-1.99": 525,
+      "2.0-3.99": 564,
+      "4.0+": 479
+    }
+  }
+}

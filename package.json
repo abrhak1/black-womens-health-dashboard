@@ -1,0 +1,10 @@
+{
+  "name": "black-womens-health-dashboard",
+  "version": "1.0.0",
+  "description": "Interactive dashboard: insurance coverage and cost barriers among Black/African American women, 2024 NHIS Adult dataset",
+  "author": "Abrha Kesetebrhan",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "build": "node build/build.js" },
+  "devDependencies": { "typescript": "^5.4.0" }
+}
